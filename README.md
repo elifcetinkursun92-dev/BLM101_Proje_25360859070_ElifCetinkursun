@@ -11,4 +11,4 @@ Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü Algoritmalar ve P
 `gcc 25360859070_ElifCetinkursun.c -o simulasyon && ./simulasyon`
 
 ## Dokümanlar
-- [Proje Raporu (PDF)](./25360859070_ElifCetinkursun.pdf)
+- [Proje Raporu (PDF)](BLM101_Proje_Ödevi_Raporu_-_Elif_Çetinkurşun.pdf)
